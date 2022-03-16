@@ -25,6 +25,7 @@ If you want to build bluray_player you will need **libmpv** installed on your sy
 Blu-ray path can be a device, a filename, or a directory. With no argument, the default device for your operating system will be used.
 
 <pre>
+bluray_info
 bluray_info /dev/sr0
 bluray_info movie.iso
 bluray_info Media/Blu-ray-Movie/
