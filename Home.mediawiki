@@ -35,6 +35,10 @@ bluray_info Media/Blu-ray-Movie/
 
 bluray_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and NetBSD.
 
+== Other Software ==
+
+'''libbluray''' ships with sample binaries that are also very helpful. See '''bd_info''' for generic information, and '''bd_splice''' to also copy a title.
+
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/bluray_info/issues open a bug] here on GitHub.
