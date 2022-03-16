@@ -16,7 +16,7 @@ You will need '''automake''' and '''autoconf''' to build configure scripts. Once
 
 <pre>autoreconf -fi</pre>
 
-If you want to build bluray_player you will need **libmpv** installed on your system. Then, pass the build option to configure.
+If you want to build bluray_player you will need '''libmpv''' installed on your system. Then, pass the build option to configure.
 
 <pre>./configure --with-libmpv</pre>
 
