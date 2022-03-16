@@ -12,7 +12,7 @@ Programs include:
 
 The two libraries that need to be installed for bluray_info to work is '''libbluray''' and '''libaacs'''.
 
-You will need **automake** and **autoconf** to build configure scripts. Once they are built, you can run configure, make, make install as normal:
+You will need '''automake''' and '''autoconf''' to build configure scripts. Once they are built, you can run configure, make, make install as normal:
 
 <pre>autoreconf -fi</pre>
 
