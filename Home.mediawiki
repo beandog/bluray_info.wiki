@@ -1,0 +1,23 @@
+= bluray_info =
+
+The '''bluray_info''' project contains a collection of programs to access information about Blu-rays and extract content.
+
+Programs include:
+
+* [[bluray_info]] - display information about a Blu-ray in human-readable, JSON, or OGM chapter formats.
+* [[bluray_copy]] - copy tracks, chapters, from a Blu-ray to a file or stdout
+* [[bluray_player]] - a small Blu-ray player using libmpv as backend
+
+== Building ==
+
+You will need **automake** and **autoconf** to build configure scripts. Once they are built, you can run configure, make, make install as normal:
+
+<pre>autoreconf -fi</pre>
+
+If you want to build bluray_player you will need **libmpv** installed on your system. Then, pass the build option to configure.
+
+<pre>./configure --with-libmpv</pre>
+
+----
+
+bluray_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and NetBSD.
