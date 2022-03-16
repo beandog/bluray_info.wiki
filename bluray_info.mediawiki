@@ -5,3 +5,77 @@ bluray_info can display summary information about a track / playlist, and additi
 By default, bluray_info will display information about all the tracks / playlists. This can be overriden with the '''-t''' or '''--track''', or '''-p''' or '''--playlist''' options.
 
 See also ''man bluray_info''
+
+== Usage ==
+
+<pre>
+bluray_info [path] [options]
+
+Options:
+  -m, --main               Limit to main title (default: all)
+  -t, --title <number>     Limit to selected title
+  -p, --playlist <number>  Limit to selected playlist
+  -j, --json               Display format as JSON
+
+Extra information:
+  -v, --video              Display video streams
+  -a, --audio              Display audio streams
+  -s, --subtitles          Display subtitles
+  -c, --chapters           Display chapters
+  -x, --all                Display all
+
+Narrow results:
+  -A, --has-audio          Title has audio
+  -S, --has-subtitles      Title has subtitles
+  -E, --seconds <number>   Title has minimum number of seconds
+  -M, --minutes <number>   Title has minimum number of minutes
+
+Other:
+  -g, --xchap              Display title's chapter format for mkvmerge
+  -k, --keydb <filename>   Location to KEYDB.cfg (default: ~/.config/aacs/KEYDB.cfg)
+  -h, --help               This output
+      --version            Version information
+</pre>
+
+== Track / Playlist ==
+
+Blu-rays have two different indexes for selecting a title provided by libbluray: a track number or a playlist. Track numbers are provided for convenience, while playlists are the how titles are stored on a Blu-ray. bluray_info will display both of these on its output. Playlists will run up into the hundreds as far as indexing goes, while tracks are a one-indexed list.
+
+You can specify the Blu-ray title to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' or ''<nowiki>-p #</nowiki>'' or ''<nowiki>--playlist #</nowiki>'' arguments.
+
+By default, all titles are displayed.
+
+You can display only the main title by using ''<nowiki>-m</nowiki>'' or ''<nowiki>--main</nowiki>''.
+
+== JSON ==
+
+bluray_info can print disc information in JSON, for programming languages to use. Use ''<nowiki>-j</nowiki>'' or ''<nowiki>--json</nowiki>'' argument.
+
+== Matroska Chapters ==
+
+The [https://www.bunkus.org/videotools/ogmtools/ ogmtools] package includes a program called [https://www.bunkus.org/videotools/ogmtools/dvdxchap.1.html dvdxchap] which will output a list of chapters in a format that can then be used by [https://mkvtoolnix.download/doc/mkvmerge.html#mkvmerge.chapters mkvmerge] simple chapter format.
+
+bluray_info provides the same functionality, when the ''<nowiki>--xchap</nowiki>'' argument is passed. With no title or playlist argument given, bluray_info will display the main title.
+
+Sample output:
+
+<pre>
+CHAPTER01=00:00:00.000
+CHAPTER01NAME=Chapter 01
+CHAPTER02=00:21:34.534
+CHAPTER02NAME=Chapter 02
+CHAPTER03=00:42:02.234
+CHAPTER03NAME=Chapter 03
+CHAPTER04=01:03:22.234
+CHAPTER04NAME=Chapter 04
+CHAPTER05=01:24:04.234
+CHAPTER05NAME=Chapter 05
+CHAPTER06=01:44:49.234
+CHAPTER06NAME=Chapter 06
+</pre>
+
+You can then use mkvmerge to import it:
+
+<pre>
+mkvmerge -o bluray_video.mkv --chapters chapters.txt bluray_video.m2ts
+</pre>
