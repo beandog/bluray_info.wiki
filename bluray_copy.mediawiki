@@ -1,0 +1,71 @@
+The ''bluray_copy'' program will copy a track or track and specific chapters from a Blu-ray to a filename, or to stdout.
+
+By default ''bluray_copy'' will copy the main title, which can be overridden with the ''--track'' or ''--playlist'' argument.
+
+See also ''man bluray_copy''
+
+== Usage ==
+
+<pre>bluray_copy [path] [options]
+
+Options:
+  -m, --main               Copy main title (default)
+  -t, --title <#>          Copy title number
+  -p, --playlist <#>       Copy playlist number
+  -c, --chapter <#>[-#]    Copy chapter number or range
+
+Destination:
+  -o, --output <filename>  Save to filename (default: bluray_title_###.m2ts)
+      --output -           Write to stdout
+
+Other:
+  -k, --keydb <filename>   Location to KEYDB.cfg (default: ~/.config/aacs/KEYDB.cfg)
+  -a, --angle <#>          Video angle (default: 1)
+  -h, --help               This output
+      --version            Version information</pre>
+
+== Format ==
+
+The format of the track copied is the same on the disc, namely, an MPEG2 transport stream container audio and video.
+
+<pre>
+bluray_copy -o bluray_video.m2ts
+</pre>
+
+You can use a program like [http://ffmpeg.org/ ffprobe] or [https://mediaarea.net/en/MediaInfo MediaInfo] to display more details about the copy.
+
+== Chapters ==
+
+bluray_copy by default will copy all the chapters on a title. You can specify chapters using ''<nowiki>-c #-#</nowiki>'' arguments.
+
+An example, copy only the second through fifth chapters:
+
+<code>
+bluray_copy -c 2-5
+</code>
+
+== Output Filename ==
+
+By default, bluray_copy will save the file to ''<nowiki>bluray_title_<title_number>.m2ts</nowiki>''. The filename can be overriden using the ''-o'' argument:
+
+<pre>
+bluray_copy -o my_bluray.m2ts
+</pre>
+
+== Dumping to stdout ==
+
+You an use bluray_copy to pipe the output directly to stdout. This is useful if, for example, you want to remux the data directly, or send it to another application, like ffmpeg.
+
+Simply pass the output filename as ''-''
+
+One example of using a pipe would to be send it directly to [http://ffmpeg.org ffmpeg] to remux it to another format:
+
+<pre>
+bluray_copy -o - | ffmpeg -i - -codec copy bluray_video.mkv
+</pre>
+
+Or even re-encode it:
+
+<pre>
+bluray_copy -o - | ffmpeg -i - bluray_video.mp4
+</pre>
