@@ -1,0 +1,7 @@
+The '''bluray_info''' program will display Blu-ray content in human-readable, JSON, or OGM chapter formats.
+
+bluray_info can display summary information about a track / playlist, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
+
+By default, bluray_info will display information about all the tracks / playlists. This can be overriden with the '''-t''' or '''--track''', or '''-p''' or '''--playlist''' options.
+
+See also ''man bluray_info''
