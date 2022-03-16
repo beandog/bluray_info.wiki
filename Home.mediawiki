@@ -10,6 +10,8 @@ Programs include:
 
 == Building ==
 
+The two libraries that need to be installed for bluray_info to work is '''libbluray''' and '''libaacs'''.
+
 You will need **automake** and **autoconf** to build configure scripts. Once they are built, you can run configure, make, make install as normal:
 
 <pre>autoreconf -fi</pre>
@@ -18,6 +20,16 @@ If you want to build bluray_player you will need **libmpv** installed on your sy
 
 <pre>./configure --with-libmpv</pre>
 
-----
+== Device ==
+
+Blu-ray path can be a device, a filename, or a directory. With no argument, the default device for your operating system will be used.
+
+<pre>
+bluray_info /dev/sr0
+bluray_info movie.iso
+bluray_info Media/Blu-ray-Movie/
+</pre>
+
+== Compatability ==
 
 bluray_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and NetBSD.
