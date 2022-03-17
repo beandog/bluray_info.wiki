@@ -28,7 +28,7 @@ Blu-ray path can be a device, a filename, or a directory. With no argument, the 
 bluray_info
 bluray_info /dev/sr0
 bluray_info movie.iso
-bluray_info Media/Blu-ray-Movie/
+bluray_info ~/Videos/Blu-ray/
 </pre>
 
 == Compatability ==
