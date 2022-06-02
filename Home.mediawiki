@@ -4,7 +4,7 @@ The '''bluray_info''' project contains a collection of programs to access inform
 
 Programs include:
 
-* [[bluray_info]] - display information about a Blu-ray in human-readable, JSON, or OGM chapter formats.
+* [[bluray_info]] - display information about a Blu-ray in human-readable, JSON, or MKV chapter formats.
 * [[bluray_copy]] - copy tracks, chapters, from a Blu-ray to a file or stdout
 * [[bluray_player]] - a small Blu-ray player using libmpv as backend
 
