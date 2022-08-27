@@ -10,7 +10,7 @@ Programs include:
 
 == Building ==
 
-The two libraries that need to be installed for bluray_info to work is '''libbluray''' and '''libaacs'''.
+The two libraries that need to be installed for bluray_info to work is '''libbluray''' (at least version 1.2.0) and '''libaacs'''.
 
 Configuration and installation uses common scripts:
 <pre>./configure
