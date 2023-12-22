@@ -1,6 +1,6 @@
-The ''bluray_copy'' program will copy a track or track and specific chapters from a Blu-ray to a filename, or to stdout.
+The ''bluray_copy'' program will copy a playlist or playlist and specific chapters from a Blu-ray to a filename, or to stdout.
 
-By default ''bluray_copy'' will copy the main title, which can be overridden with the ''--track'' or ''--playlist'' argument.
+By default ''bluray_copy'' will copy the main playlist, which can be overridden with the ''--playlist'' argument.
 
 See also ''man bluray_copy''
 
@@ -9,8 +9,7 @@ See also ''man bluray_copy''
 <pre>bluray_copy [path] [options]
 
 Options:
-  -m, --main               Copy main title (default)
-  -t, --title <#>          Copy title number
+  -m, --main               Copy main playlist (default)
   -p, --playlist <#>       Copy playlist number
   -c, --chapter <#>[-#]    Copy chapter number or range
 
@@ -46,7 +45,7 @@ bluray_copy -c 2-5
 
 == Output Filename ==
 
-By default, bluray_copy will save the file to ''<nowiki>bluray_title_<title_number>.m2ts</nowiki>''. The filename can be overriden using the ''-o'' argument:
+By default, bluray_copy will save the file to ''<nowiki>bluray_playlist_<playlist_number>.m2ts</nowiki>''. The filename can be overriden using the ''-o'' argument:
 
 <pre>
 bluray_copy -o my_bluray.m2ts
@@ -67,5 +66,5 @@ bluray_copy -o - | ffmpeg -i - -codec copy bluray_video.mkv
 Or even re-encode it:
 
 <pre>
-bluray_copy -o - | ffmpeg -i - bluray_video.mp4
+bluray_copy -o - | ffmpeg -i - bluray_video.webm
 </pre>
