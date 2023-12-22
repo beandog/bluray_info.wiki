@@ -10,9 +10,8 @@ See also ''man bluray_player''
 bluray_player [bluray path] [options]
 
 Title selection:
-  -m, --main               Play main title (default)
-  -t, --title <#>          Play title number
-  -p, --playlist <#>       Play playlist number
+  -m, --main               Play main playlist (default)
+  -p, --playlist <#>       Play playlist number (must not use --duplicates option from bluray_info for reference)
   -c, --chapters <#>[-#]   Play chapter number(s)
 
 Languages - ISO 639-2 three-letter language codes (eng, deu, fra, spa, ...):
