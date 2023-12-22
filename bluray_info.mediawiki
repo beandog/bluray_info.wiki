@@ -1,8 +1,8 @@
 The '''bluray_info''' program will display Blu-ray content in human-readable, JSON, or MKV chapter formats.
 
-bluray_info can display summary information about a track / playlist, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
+bluray_info can display summary information about a playlist, and additionally include more details about the audio streams, the video stream, the chapters, the subtitles, and the cells.
 
-By default, bluray_info will display information about all the tracks / playlists. This can be overriden with the '''-t''' or '''--track''', or '''-p''' or '''--playlist''' options.
+By default, bluray_info will display information about all the playlists.
 
 See also ''man bluray_info''
 
@@ -12,8 +12,7 @@ See also ''man bluray_info''
 bluray_info [path] [options]
 
 Options:
-  -m, --main               Limit to main title (default: all)
-  -t, --title <number>     Limit to selected title
+  -m, --main               Limit to main playlist (default: all)
   -p, --playlist <number>  Limit to selected playlist
   -j, --json               Display format as JSON
 
@@ -36,16 +35,6 @@ Other:
   -h, --help               This output
       --version            Version information
 </pre>
-
-== Track / Playlist ==
-
-Blu-rays have two different indexes for selecting a title provided by libbluray: a track number or a playlist. Track numbers are provided for convenience, while playlists are the how titles are stored on a Blu-ray. bluray_info will display both of these on its output. Playlists will run up into the hundreds as far as indexing goes, while tracks are a one-indexed list.
-
-You can specify the Blu-ray title to view information about using ''<nowiki>-t #</nowiki>'' or ''<nowiki>--track #</nowiki>'' or ''<nowiki>-p #</nowiki>'' or ''<nowiki>--playlist #</nowiki>'' arguments.
-
-By default, all titles are displayed.
-
-You can display only the main title by using ''<nowiki>-m</nowiki>'' or ''<nowiki>--main</nowiki>''.
 
 == JSON ==
 
