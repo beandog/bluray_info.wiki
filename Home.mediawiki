@@ -16,7 +16,7 @@ The two libraries that need to be installed for bluray_info to work is '''libblu
 Configuration and installation uses common scripts:
 <pre>./configure
 make
-make install</pre>
+sudo make install</pre>
 
 If you want to build '''bluray_player''' you will need '''libmpv''' installed on your system. Then, pass the build option to configure.
 
