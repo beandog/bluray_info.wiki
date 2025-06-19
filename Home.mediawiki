@@ -7,6 +7,7 @@ Programs include:
 * [[bluray_info]] - display information about a Blu-ray in human-readable, JSON, or MKV chapter formats.
 * [[bluray_copy]] - copy tracks, chapters, from a Blu-ray to a file or stdout
 * [[bluray_player]] - a small Blu-ray player using libmpv as backend
+* [[bluray_backup]] - do a complete backup of a disc minus the DRM
 * [[bluray_rip]] - an ffmpeg wrapper to rip or copy Blu-ray titles
 
 == Building ==
