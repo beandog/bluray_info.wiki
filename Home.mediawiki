@@ -33,9 +33,21 @@ bluray_info movie.iso
 bluray_info ~/Videos/Blu-ray/
 </pre>
 
+== DRM and libaacs ==
+
+You will need to download a KEYDB file from [http://fvonline-db.bplaced.net/], unzip the file, and put it in ''~/.config/aacs/''
+
 == Compatability ==
 
-bluray_info has been tested on GNU/Linux, OpenBSD, FreeBSD, and NetBSD.
+bluray_info has been tested on GNU/Linux, OpenBSD, FreeBSD, NetBSD, and MSYS2.
+
+== Ubuntu ==
+
+Install dependencies:
+
+<pre>
+apt install build-essential libmpv2 libbluray2 libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
+</pre>
 
 == Other Software ==
 
