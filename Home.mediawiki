@@ -59,7 +59,7 @@ man bluray_rip
 Install dependencies:
 
 <pre>
-sudo apt install build-essential libmpv2 libbluray2 libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
+sudo apt install build-essential libmpv2 libmpv-dev libbluray2 libbluray-dev libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
 </pre>
 
 == Other Software ==
