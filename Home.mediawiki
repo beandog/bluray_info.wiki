@@ -78,6 +78,23 @@ Install dependencies:
 sudo apt install build-essential libmpv2 libmpv-dev libbluray2 libbluray-dev libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
 </pre>
 
+=== FreeBSD ===
+
+Install build packages and multimedia dependencies:
+
+<pre>
+pkg install gcc libdvdread pkgconf mpv
+cd /usr/ports/multimedia/libdvdcss && make
+</pre>
+
+Your user must be in the ''operator'' group. You can edit ''/etc/group'' and add your user there:
+
+<pre>
+operator:*:5:root,beandog
+</pre>
+
+Default DVD device is ''/dev/cd0d'', and dvd_info will automatically use that one, so you don't have to specify it.
+
 === GhostBSD ===
 
 To build from source:
