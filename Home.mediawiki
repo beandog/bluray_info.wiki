@@ -84,4 +84,5 @@ To build from source:
 
 <pre>
 sudo pkg install -g 'GhostBSD*-dev'
+sudo pkg install pkgconf cmake libbluray
 </pre>
