@@ -54,14 +54,6 @@ man bluray_backup
 man bluray_rip
 </pre>
 
-== Ubuntu ==
-
-Install dependencies:
-
-<pre>
-sudo apt install build-essential libmpv2 libmpv-dev libbluray2 libbluray-dev libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
-</pre>
-
 == Other Software ==
 
 '''libbluray''' ships with sample binaries that are also very helpful. See '''bd_info''' for generic information, and '''bd_splice''' to also copy a title.
@@ -75,3 +67,21 @@ ffmpeg -playlist 1 bluray:/dev/sr0 -codec copy bluray.mkv
 == Help ==
 
 If you run into problems, feel free to [https://wonkabar.org/contact-me/ contact me] or [https://github.com/beandog/bluray_info/issues open a bug] here on GitHub.
+
+== Operating Systems ==
+
+=== Ubuntu ===
+
+Install dependencies:
+
+<pre>
+sudo apt install build-essential libmpv2 libmpv-dev libbluray2 libbluray-dev libbluray-bdj libbdplus0 libaacs0 java-common ffmpeg
+</pre>
+
+=== GhostBSD ===
+
+To build from source:
+
+<pre>
+sudo pkg install -g 'GhostBSD*-dev'
+</pre>
